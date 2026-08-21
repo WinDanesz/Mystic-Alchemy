@@ -1,4 +1,4 @@
-# Mystic Alchemy Legac
+# Mystic Alchemy Legacy
 
 A reimagining of potion brewing in Minecraft using in-world crafting.
 
